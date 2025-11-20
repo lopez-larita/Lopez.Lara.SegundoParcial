@@ -1,0 +1,26 @@
+[
+  {
+    "cantidadTareasDomesticas": 8,
+    "nombre": "Limpito",
+    "nivelEnergia": 10,
+    "numeroSerie": 100
+  },
+  {
+    "cantidadTareasDomesticas": 3,
+    "nombre": "Cocinita",
+    "nivelEnergia": 80,
+    "numeroSerie": 200
+  },
+  {
+    "capacidadCargaMaxima": 500,
+    "nombre": "Fabrica-1",
+    "nivelEnergia": 15,
+    "numeroSerie": 300
+  },
+  {
+    "capacidadCargaMaxima": 200,
+    "nombre": "Grua1",
+    "nivelEnergia": 90,
+    "numeroSerie": 301
+  }
+]
